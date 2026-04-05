@@ -1,0 +1,4 @@
+interface:
+  display_name: "WeApp Sidecar Debugging"
+  short_description: "Debug WeChat Mini Program sidecar automation"
+  default_prompt: "Use $weapp-devtools-sidecar-debugging to diagnose a WeChat Mini Program page that fails to render fields or accept element_input in DevTools automation."
